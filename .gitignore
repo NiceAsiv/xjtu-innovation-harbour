@@ -1,0 +1,25 @@
+# The public repository contains source and text data only.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/ASSETS.md
+!/LICENSE
+!/LICENSE-MODEL.md
+!/src/
+!/tools/
+!/docs/
+/src/*
+!/src/*.py
+!/src/osm.json
+/tools/*
+!/tools/*.py
+!/tools/route.json
+/docs/*
+!/docs/*.md
+__pycache__/
+*.pyc
+*.blend*
+*.mp4
+*.zip
+.env*
